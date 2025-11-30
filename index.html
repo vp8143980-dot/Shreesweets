@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweets Order Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Sweets Order Form</h2>
+
+  <form action="https://api.web3forms.com/submit" method="POST" id="SweetForm">
+
+    <!-- Access Key -->
+    <input type="hidden" name="access_key" value="4d4f14d8-e2b7-4500-af88-0b082f2dc962">
+
+    <label>Your Name</label>
+    <input type="text" name="name" required placeholder="Enter your name">
+
+    <label>Phone Number</label>
+    <input type="tel" name="phone" required placeholder="Enter phone number">
+
+    <label>Select  Sweet Item</label>
+    <select name="food_item" required>
+      <option value="">Choose a Sweet item</option>
+      <option value="Veg Thali">Regular Sweets</option>
+      <option value="Paneer Tikka">Special Sweets</option>
+      <option value="Masala Dosa">Dairy Items</option>
+      <option value="Chole Bhature">Bakery</option>
+      <option value="Samosa (2 Pc)">Birthday Product</option>
+      <option value="Sandwich">Snacks</option>
+      <option value="Burger">Chocolate</option>
+      <option value="Pizza (Regular)">Cold Drink</option>
+      <option value="Cold Coffee">Ice Cream</option>
+    </select>
+
+    <label>Quantity</label>
+    <input type="number" name="quantity" required placeholder="Enter quantity">
+
+    <label>Delivery Address</label>
+    <textarea name="address" required placeholder="Enter full delivery address"></textarea>
+
+    <label>Extra Instructions</label>
+    <textarea name="message" placeholder="Less spicy? No onions? Fast delivery?"></textarea>
+
+    <button type="submit">Place Order</button>
+  </form>
+
+  <p class="success" id="successMsg">Order submitted successfully!</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
